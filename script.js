@@ -15,9 +15,9 @@ function generateQR() {
 
     qr = new QRCode(result, {
         text: text,
-        width: 200,
-        height: 200,
-        correctLevel: QRCode.CorrectLevel.H
+        width: 400,
+        height: 400,
+        correctLevel: QRCode.CorrectLevel.M
     });
 
     downloadBtn.style.display = "block";
