@@ -73,3 +73,9 @@ button:hover {
 #downloadBtn:hover {
     background: #15803d;
 }
+#qrResult canvas,
+#qrResult img {
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
